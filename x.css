@@ -1,0 +1,67 @@
+/* a:hover{
+    color: red;
+    text-decoration: none
+} */
+/* 
+button{
+    padding: 15px;
+    background-color: black;
+    color: white;
+    border: none;
+    transition: all .3s ease-in
+}
+
+button:active{
+    background-color: blue;
+    scale: .5
+} */
+
+/* a:link{
+    color: green
+}
+
+a:visited{
+    color: red
+}
+
+a:focus{
+    outline: 2px solid rgb(255, 0, 119);
+}
+
+a:focus-visible{
+    outline: 2px solid rgb(123, 189, 24);
+} */
+
+/* li:nth-child(3n+2){
+    color: rgb(222, 6, 250)
+} */
+
+/* h1::before{
+    content: "Hello, "
+}
+
+h1::after{
+    content: " :)"
+} */
+
+/* h3::first-letter{
+    color: violet;
+    font-size: 30px
+}
+
+h3::selection{
+    background-color: gray
+}
+
+h3::first-line{
+    color: aqua
+} */
+
+li{
+    color: blue
+}
+
+input::placeholder{
+    color: hsl(va(), saturation, lightness);
+    font-size: 15px
+}
